@@ -23,6 +23,7 @@ This GitHub is where I put the supply chain analytics projects I build: forecast
 
 | Project | What it does | Tools |
 |---|---|---|
+| [Geo-Resilient Chip Sourcing](https://github.com/saugata-bhattacharjee/geo-resilient-sourcing) | Where should a German car-parts maker buy its chips after the Nexperia crisis? Simulates 10,000 years of supply cutoffs and finds the supplier mix that cuts the bad-year cost by 9% | Python, Monte Carlo, CVaR (cvxpy), Streamlit |
 | [Supply Chain Risk Control Tower](https://github.com/saugata-bhattacharjee/supply-chain-risk-control-tower) | Pulls live EUR/USD and Rotterdam port wind data into a risk score, a dashboard and email alerts | n8n, Docker, Python, SQL, Tableau |
 | [Demand Planning Automation](https://github.com/saugata-bhattacharjee/demand-planning-automation) | 6-script forecasting and replenishment pipeline for perishables. Manual planning effort down 96% | Python, Prophet, BPMN |
 | [Dairy Forecasting & S&OP](https://github.com/saugata-bhattacharjee/dairy-forecasting-sop) | From EDA to Prophet with promotion effects to an automated S&OP report | Python, Prophet, Holt-Winters, Tableau |
